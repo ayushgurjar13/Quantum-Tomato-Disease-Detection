@@ -1,0 +1,7 @@
+# Quantum Tomato Disease Detection
+
+## Description
+A hybrid quantum-classical deep learning system for accurate tomato plant disease detection achieving 95.1% accuracy. Combines MobileNetV2 with custom quantum-inspired processing layers.
+
+## Topics
+quantum-machine-learning, deep-learning, plant-disease-detection, tensorflow, streamlit, computer-vision, precision-agriculture, image-classification, mobilenet, hybrid-ai
